@@ -47,18 +47,18 @@ export const BookingModal = ({ isOpen, onClose }: { isOpen: boolean, onClose: ()
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            className="relative w-full max-w-lg bg-card border border-border rounded-3xl shadow-2xl overflow-hidden z-10"
+            className="relative w-full max-w-lg bg-card border border-border rounded-3xl shadow-2xl overflow-hidden z-10 max-h-[90vh] md:max-h-[85vh] flex flex-col"
           >
-            <div className="p-6 border-b border-border flex justify-between items-center bg-muted/50">
-              <h3 className="font-bold tracking-tight text-lg flex items-center gap-2">
-                <Calendar className="text-[#D26A3A]" size={20} /> Agendar Consulta
+            <div className="p-4 md:p-6 border-b border-border flex justify-between items-center bg-muted/50 shrink-0">
+              <h3 className="font-bold tracking-tight text-base md:text-lg flex items-center gap-2">
+                <Calendar className="text-[#D26A3A]" size={18} /> Agendar Consulta
               </h3>
               <button onClick={onClose} className="p-2 bg-white rounded-full text-muted-foreground hover:text-foreground hover:bg-muted transition-colors">
-                <X size={18} />
+                <X size={16} />
               </button>
             </div>
             
-            <form onSubmit={handleSubmit} className="p-8 space-y-6">
+            <form onSubmit={handleSubmit} className="p-6 md:p-8 space-y-4 md:space-y-6 overflow-y-auto">
               <div>
                 <label className="block text-sm font-bold text-foreground mb-2">Nombre Completo</label>
                 <input 

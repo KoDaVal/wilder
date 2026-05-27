@@ -46,17 +46,17 @@ export const ServicesSection = () => {
   ]
 
   return (
-    <section id="servicios" className="py-32 px-6 bg-muted/30">
+    <section id="servicios" className="py-16 md:py-32 px-4 md:px-6 bg-muted/30">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-20"
+          className="text-center mb-12 md:mb-20"
         >
           <span className="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">Especialidades</span>
-          <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-foreground">Servicios Profesionales</h2>
-          <p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto font-medium">Intervenciones basadas en evidencia científica, adaptadas a tus necesidades para promover un cambio real y duradero.</p>
+          <h2 className="text-3xl sm:text-4xl md:text-6xl font-black tracking-tighter text-foreground">Servicios Profesionales</h2>
+          <p className="mt-4 md:mt-6 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto font-medium">Intervenciones basadas en evidencia científica, adaptadas a tus necesidades para promover un cambio real y duradero.</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

@@ -231,7 +231,7 @@ export const TextAnimate: FC<Props> = ({
   return (
     <motion.h2
       ref={ref}
-      style={{ display: "flex", overflow: "hidden" }}
+      style={{ overflow: "hidden" }}
       role="heading"
       variants={container}
       initial="hidden"
@@ -239,10 +239,14 @@ export const TextAnimate: FC<Props> = ({
       className={className || "mt-10 text-4xl font-black text-black py-5 pb-8 md:text-5xl"}
       {...props}
     >
-      {letters.map((letter, index) => (
-        <motion.span key={index} variants={child}>
-          {letter === " " ? "\u00A0" : letter}
-        </motion.span>
+      {text.split(" ").map((word, wordIndex) => (
+        <span key={wordIndex} className="inline-block whitespace-nowrap mr-[0.22em]">
+          {word.split("").map((letter, letterIndex) => (
+            <motion.span key={letterIndex} variants={child} className="inline-block">
+              {letter}
+            </motion.span>
+          ))}
+        </span>
       ))}
     </motion.h2>
   )

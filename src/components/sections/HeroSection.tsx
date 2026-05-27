@@ -40,7 +40,7 @@ export const HeroSection = ({ onBook }: { onBook: () => void }) => {
             <TextAnimate 
               text="También está bien, no estar bien." 
               type="whipInUp" 
-              className="text-5xl md:text-7xl lg:text-[85px] font-black tracking-tighter leading-[1.05] mb-8 text-white drop-shadow-md"
+              className="text-4xl sm:text-5xl md:text-7xl lg:text-[85px] font-black tracking-tighter leading-[1.05] mb-8 text-white drop-shadow-md"
             />
 
             <motion.p

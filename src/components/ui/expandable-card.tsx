@@ -45,22 +45,22 @@ export const ExpandableCard = ({ title, subtitle, description, icon }: Expandabl
             />
             <motion.div
               layoutId={`card-${layoutId}`}
-              className="relative w-full max-w-2xl bg-white border border-border rounded-[2rem] shadow-2xl overflow-hidden z-10 flex flex-col"
+              className="relative w-full max-w-2xl bg-white border border-border rounded-[2rem] shadow-2xl overflow-y-auto z-10 flex flex-col max-h-[90vh] md:max-h-[85vh]"
             >
-              <div className="p-8 md:p-12">
+              <div className="p-6 sm:p-8 md:p-12 relative">
                 <button
                   onClick={() => setIsOpen(false)}
-                  className="absolute top-8 right-8 p-2 rounded-full bg-muted text-muted-foreground hover:bg-primary hover:text-white transition-colors"
+                  className="absolute top-6 right-6 md:top-8 md:right-8 p-2 rounded-full bg-muted text-muted-foreground hover:bg-primary hover:text-white transition-colors z-20"
                 >
                   <X size={20} />
                 </button>
                 <motion.div layoutId={`icon-${layoutId}`} className="mb-6 text-primary">
                   {icon}
                 </motion.div>
-                <motion.h3 layoutId={`title-${layoutId}`} className="text-3xl md:text-4xl font-bold text-foreground mb-4 tracking-tight">
+                <motion.h3 layoutId={`title-${layoutId}`} className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-4 tracking-tight pr-10">
                   {title}
                 </motion.h3>
-                <motion.p layoutId={`subtitle-${layoutId}`} className="text-sm font-medium text-muted-foreground uppercase tracking-widest mb-8">
+                <motion.p layoutId={`subtitle-${layoutId}`} className="text-xs sm:text-sm font-medium text-muted-foreground uppercase tracking-widest mb-6 md:mb-8">
                   {subtitle}
                 </motion.p>
                 <motion.div
@@ -68,7 +68,7 @@ export const ExpandableCard = ({ title, subtitle, description, icon }: Expandabl
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 20 }}
                   transition={{ delay: 0.1 }}
-                  className="text-lg text-foreground/80 leading-relaxed"
+                  className="text-base sm:text-lg text-foreground/80 leading-relaxed"
                 >
                   {description}
                 </motion.div>
