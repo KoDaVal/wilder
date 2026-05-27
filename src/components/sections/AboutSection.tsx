@@ -15,7 +15,7 @@ export const AboutSection = () => {
         >
           <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-[2rem] overflow-hidden shadow-2xl">
             <img 
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop" 
+              src="/FotoWilder.jpeg" 
               alt="Psicólogo profesional" 
               className="w-full h-full object-cover"
             />
